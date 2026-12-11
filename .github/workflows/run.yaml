@@ -62,7 +62,7 @@ jobs:
   release:
     needs: build
     runs-on: ubuntu-latest
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/testing'
     steps:
       - name: Download artifacts
         uses: actions/download-artifact@v8

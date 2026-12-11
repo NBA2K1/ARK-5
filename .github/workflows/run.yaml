@@ -2,7 +2,7 @@ name: ARK-5
 on:
   push:
     branches:
-      - main
+      - testing
   pull_request:
     paths-ignore:
       - 'README.md'

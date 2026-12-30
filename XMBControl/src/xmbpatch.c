@@ -26,6 +26,8 @@
 #include <pspsdk.h>
 #include <pspkernel.h>
 #include <psppower.h>
+#include <pspsyscon.h>
+#include <psppayloadex.h>
 #include <psputility_sysparam.h>
 
 #include <systemctrl_ark.h>
@@ -358,14 +360,21 @@ struct {
     int max_model;
 } tm_paths[] = {
     {"1.50 ARK", "DCARK/150/reboot150.prx", PSP_1000, PSP_1000},
-    {"5.00 M33-7", "500M33/reboot.prx", PSP_1000, PSP_3000},
-    {"5.50 M33-7", "550M33/reboot.prx", PSP_1000, PSP_3000},
-    {"5.70 M33-7", "570M33/reboot.prx", PSP_4000, PSP_GO},
+    {"1.50 ARK 02g", "DCARK/15002g/reboot15002g.prx", PSP_2000, PSP_2000},
+    {"4.01 M33-8", "401M33/reboot.prx", PSP_1000, PSP_2000},
+    {"4.01 Testing Tool M33-8", "401TTM33/reboot.prx", PSP_1000, PSP_1000},
+    {"4.20 M33-8", "420M33/reboot.prx", PSP_3000, PSP_3000},
+    {"4.21 M33-8", "421M33/reboot.prx", PSP_3000, PSP_3000},
+    {"5.00 M33-8", "500M33/reboot.prx", PSP_1000, PSP_3000},
+    {"5.02 Testing Tool M33-8", "502TTM33/reboot.prx", PSP_1000, PSP_1000},
+    {"5.50 M33-8", "550M33/reboot.prx", PSP_1000, PSP_3000},
+    {"5.55 Testing Tool M33-8", "555TTM33/reboot.prx", PSP_1000, PSP_1000},
+    {"5.70 M33-8", "570M33/reboot.prx", PSP_4000, PSP_GO},
     {"6.20 PRO-D", "620PRO/reboot.prx", PSP_1000, PSP_GO},
     {"6.20 LME-3", "620LME/reboot.prx", PSP_1000, PSP_GO},
     {"6.39 PRO-D", "639PRO/reboot.prx", PSP_1000, PSP_9000},
     {"6.39 LME-3", "639LME/reboot.prx", PSP_1000, PSP_9000},
-    {"6.60 Testing Tool ARK", "660TTARK/reboot.prx", PSP_1000, PSP_1000},
+    {"6.60 Testing Tool ARK-5", "660TTARK/reboot.prx", PSP_1000, PSP_1000},
     {"6.61 PRO-D", "661PRO/reboot.prx", PSP_1000, PSP_STREET},
     {"6.61 LME-3", "661LME/reboot.prx", PSP_1000, PSP_STREET},
     {"6.61 DC-ARK", "DCARK/reboot.prx", PSP_1000, PSP_STREET},
